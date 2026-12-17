@@ -1,0 +1,17 @@
+# fetched or made during setup
+.venv/
+model/
+
+# made by running and testing
+__pycache__/
+*.pyc
+renders/
+*.wav
+*.log
+
+# kept locally, not published
+releases/
+.claude/
+.mcp.json
+.vscode/
+.idea/

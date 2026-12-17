@@ -1,0 +1,5 @@
+torch==2.15.0
+tokenizers==1.0.0
+safetensors
+aiohttp
+numpy
